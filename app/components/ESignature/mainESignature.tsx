@@ -11,7 +11,7 @@ const [name,setName]=React.useState<string>('Meer');
 
 <Box sx={{display:"flex",flexDirection:'column',gap:'8',justifyContent:"top",alignItems:"center",height:"100vh"}}>
         <MainTitle title={name}/>
-    <MainTitle title={date.toDateString()}/>
+    <MainTitle title={""}/>
     <Typography variant={"subtitle1"}>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Aliquid ipsam labore nisi omnis quisquam? A accusamus adipisci amet consequuntur dignissimos distinctio dolor doloribus ducimus esse est eum expedita facilis impedit incidunt labore laudantium magni, maxime nam neque nesciunt nisi officiis optio praesentium provident quam reiciendis rerum sunt ut voluptates voluptatum.</Typography>
 
     <Box sx={{display:"flex",flexDirection:"row",gap:"50px"}}>
