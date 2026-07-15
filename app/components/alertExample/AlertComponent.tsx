@@ -1,23 +1,43 @@
 'use client'
-import React from 'react';
+import React, {useEffect} from 'react';
 import {Alert, Box} from "@mui/material";
 import CheckIcon from '@mui/icons-material/Check';
+import CloseIcon from '@mui/icons-material/Close';
 import MainButton from "@/app/components/testimonialApp/mainButton";
 type AlertProps = {
-    types: "success"|"error"|"warning"|"info"
+    types?: "success"|"error"|"warning"|"info",
+    delay?: boolean,
+    children: React.ReactNode
 }
 
-function AlertComponent({types}:AlertProps & { children: React.ReactNode}) {
+function AlertComponent({types,delay}:AlertProps):React.ReactElement {
     const [showAlert, setShowAlert] = React.useState(true);
+    const closeAlert = () => setShowAlert(false);
+    useEffect(()=>{
+        if(delay){
+            setTimeout(()=>{
+                setShowAlert(false)
+            },3000)
+        }
+    })
     return (
         <>
-            <Box sx={{display:"flex",flexDirection:'column',gap:'8',justifyContent:"top",alignItems:"center",height:"100vh",width:"100vw"}}>
-                {showAlert&&<Alert severity={types} icon={<CheckIcon fontSize="inherit" />}>
-                    Message from Alert
-                    <MainButton text={"close"} btn={"primary"} onClick={()=>setShowAlert(false)}/>
-                </Alert>}
 
-            </Box></>
+            {showAlert&& <Alert
+                sx={{ width: "80%",marginTop:"50px",height:"100px" }}
+                severity={types}
+                icon={<CheckIcon fontSize="inherit" />}
+                action={
+                    <CloseIcon
+                        onClick={closeAlert}
+                        sx={{ cursor: "pointer" }}
+                    />
+                }
+            >
+                Message from Alert
+            </Alert>}
+
+        </>
 
 
     );
