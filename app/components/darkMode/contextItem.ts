@@ -1,15 +1,18 @@
 import React from "react";
+import {PaletteMode} from "@mui/material";
 
 type darkDefine = {
-    dark:string,
-    light:string
+    dark: PaletteMode,
+    light: PaletteMode
 }
-export const contextItem:darkDefine = {
-    dark:"dark",
-    light:"light"
-}
+export const contextItem:darkDefine = 
+    {
+        dark:"dark",
+        light:"light"
+    }
+
 export interface ThemeContextType {
-    theme: string;
+    theme: PaletteMode;
     changeTheme: () => void;
 }
 

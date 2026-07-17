@@ -19,16 +19,22 @@ function MainTheme() {
 
     return (
         <>
-            <Box sx={{ display: "flex", flexDirection: "column", justifyContent: "center", gap: "50px" }}>
+            <Box sx={{ display: "flex", flexDirection: "column", justifyContent: "center", gap: "50px", height: "100vh", alignItems: "center", bgcolor: 'background.default', color: 'text.primary' }}>
                 <MainTitle title={`find the God ${theme}`} />
-                <Typography variant="h6">
+                <Typography variant="h6" sx={{ maxWidth: "600px", textAlign: "center" }}>
                     Lorem ipsum dolor sit amet, consectetur adipisicing elit...
                 </Typography>
+                <Button
+                    variant="contained"
+                    color="primary"
+                    onClick={changeTheme}>
+                    Change to {theme === "dark" ? "light" : "dark"}
+                </Button>
             </Box>
 
             <Button
                 variant="contained"
-                color="primary"
+                color="secondary"
                 sx={{ position: "fixed", top: 16, right: 16 }}
                 onClick={changeTheme}>
                 {theme}
