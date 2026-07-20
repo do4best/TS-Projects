@@ -2,10 +2,14 @@
 import { createTheme } from '@mui/material/styles';
 
 const theme = createTheme({
+    palette: {
+        background: {
+            default: '#eee',
+        },
+    },
     typography: {
         fontFamily: 'var(--font-roboto)',
     },
-    backgroundColor: '#eee',
 });
 
 export default theme;
