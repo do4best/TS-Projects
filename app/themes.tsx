@@ -1,7 +1,12 @@
+'use client';
 import React from 'react';
-import {PaletteMode} from "@mui/material";
+import {Button, PaletteMode, CssBaseline} from "@mui/material";
 import {createTheme, ThemeProvider} from "@mui/material/styles";
+import {createContext,useContext} from "react";
 
+const ThemeToggleContext = createContext<() => void>(() => {});
+
+export const useThemeToggle = () => useContext(ThemeToggleContext);
 function Themes({
                         children,
                     }: Readonly<{
@@ -15,16 +20,19 @@ function Themes({
             }
         }
     )
-    const toggleTheme1 = () =>{
+     const toggleTheme1 = () =>{
         setTheme1(theme1==="light"?"dark":"light");
     }
 
     return (
         <>
-
+            <ThemeToggleContext.Provider value={toggleTheme1}>
 <ThemeProvider theme={theme}>
+    <CssBaseline />
     {children}
+    <Button variant={'contained'} color={"info"} onClick={toggleTheme1}>Dark Mode</Button>
 </ThemeProvider>
+            </ThemeToggleContext.Provider>
         </>
     );
 }

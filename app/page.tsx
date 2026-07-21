@@ -9,6 +9,7 @@ import MainControlTemperature from "@/app/components/controlTemperature/mainCont
 import MainDarkTheme from "@/app/components/darkMode/mainDarkTheme";
 import MainSliderGrow from "@/app/components/sliderGrow/mainSliderGrow";
 import MainAnotherDark from "@/app/components/anotherDarkMode/mainAnotherDark";
+import MainDigitalClock from "@/app/components/digitalClock/mainDigitalClock";
 
 export default function Home() {
   return (
@@ -21,7 +22,8 @@ export default function Home() {
     {/*   <MainControlTemperature/>*/}
     {/*   <MainDarkTheme/>*/}
     {/*   <MainSliderGrow/>*/}
-       <MainAnotherDark/>
+    {/*   <MainAnotherDark/>*/}
+       <MainDigitalClock/>
 
 
    </>

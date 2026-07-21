@@ -2,10 +2,8 @@ import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import {AppRouterCacheProvider} from "@mui/material-nextjs/v13-appRouter";
-import {PaletteMode, ThemeProvider} from "@mui/material";
+import Themes from "@/app/themes";
 
-import {scheduleOnNextTick} from "next/dist/lib/scheduler";
-import {createTheme} from "@mui/material/styles";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -38,9 +36,9 @@ export default function RootLayout({
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
     <AppRouterCacheProvider>
-
+      <Themes>
       <body>{children}</body>
-
+      </Themes>
     </AppRouterCacheProvider>
     </html>
   );
