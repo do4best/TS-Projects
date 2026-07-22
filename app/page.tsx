@@ -10,6 +10,7 @@ import MainDarkTheme from "@/app/components/darkMode/mainDarkTheme";
 import MainSliderGrow from "@/app/components/sliderGrow/mainSliderGrow";
 import MainAnotherDark from "@/app/components/anotherDarkMode/mainAnotherDark";
 import MainDigitalClock from "@/app/components/digitalClock/mainDigitalClock";
+import MainMotion from "@/app/components/underStandingMotion/mainMotion";
 
 export default function Home() {
   return (
@@ -23,7 +24,8 @@ export default function Home() {
     {/*   <MainDarkTheme/>*/}
     {/*   <MainSliderGrow/>*/}
     {/*   <MainAnotherDark/>*/}
-       <MainDigitalClock/>
+    {/*   <MainDigitalClock/>*/}
+       <MainMotion/>
 
 
    </>
