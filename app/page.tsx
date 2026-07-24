@@ -11,6 +11,7 @@ import MainSliderGrow from "@/app/components/sliderGrow/mainSliderGrow";
 import MainAnotherDark from "@/app/components/anotherDarkMode/mainAnotherDark";
 import MainDigitalClock from "@/app/components/digitalClock/mainDigitalClock";
 import MainMotion from "@/app/components/underStandingMotion/mainMotion";
+import MainPopUpMagic from "@/app/components/popUpMagic/mainPopUpMagic";
 
 export default function Home() {
   return (
@@ -25,7 +26,8 @@ export default function Home() {
     {/*   <MainSliderGrow/>*/}
     {/*   <MainAnotherDark/>*/}
     {/*   <MainDigitalClock/>*/}
-       <MainMotion/>
+    {/*   <MainMotion/>*/}
+       <MainPopUpMagic/>
 
 
    </>

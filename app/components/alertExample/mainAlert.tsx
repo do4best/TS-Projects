@@ -9,7 +9,9 @@ function MainAlert() {
             <Box sx={{display:"flex",flexDirection:'column',gap:'20',justifyContent:"top",alignItems:"center",height:"100vh",width:"100vw"}}>
         <MainTitle title={"Alert"}/>
 
+                {/* eslint-disable-next-line react/no-children-prop */}
             <AlertComponent types={"error"} delay={false} children={undefined}/>
+                {/* eslint-disable-next-line react/no-children-prop */}
                 <AlertComponent types={"success"} delay={true} children={undefined}/>
             </Box>
 

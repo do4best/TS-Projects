@@ -30,7 +30,7 @@ function Themes({
 <ThemeProvider theme={theme}>
     <CssBaseline />
     {children}
-    <Button variant={'contained'} color={"info"} onClick={toggleTheme1}>Dark Mode</Button>
+
 </ThemeProvider>
             </ThemeToggleContext.Provider>
         </>
