@@ -1,6 +1,6 @@
 'use client'
 import React, {useEffect} from 'react';
-import {Alert, Box} from "@mui/material";
+import {Alert, Box, Typography} from "@mui/material";
 import CheckIcon from '@mui/icons-material/Check';
 import CloseIcon from '@mui/icons-material/Close';
 import MainButton from "@/app/components/testimonialApp/mainButton";
@@ -26,7 +26,7 @@ function AlertComponent({types,delay}:AlertProps):React.ReactElement {
             {showAlert&& <Alert
                 sx={{ width: "80%",marginTop:"50px",height:"100px" }}
                 severity={types}
-                icon={<CheckIcon fontSize="inherit" />}
+                icon={<CheckIcon  />}
                 action={
                     <CloseIcon
                         onClick={closeAlert}
@@ -34,8 +34,9 @@ function AlertComponent({types,delay}:AlertProps):React.ReactElement {
                     />
                 }
             >
-                Message from Alert
+
             </Alert>}
+
 
         </>
 

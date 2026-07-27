@@ -1,37 +1,39 @@
 'use client'
-import React from 'react';
-import {Alert, Box, Typography} from "@mui/material";
-import CheckIcon from "@mui/icons-material/Check";
+import React, { useState } from "react";
+import { Alert, AlertTitle, Button, IconButton } from "@mui/material";
 import CloseIcon from "@mui/icons-material/Close";
-type sentenceDetails={
-    title?:string,
-    text?:string,
-}
-function Popup({title,text}:sentenceDetails) {
-    const [alert,setAlert] = React.useState<boolean>(true);
+
+export default function Popup() {
+    const [open, setOpen] = useState(true);
+
+    if (!open) return null;
     return (
         <>
-        <Box sx={{position:"absolute", top:0,height:"100vh",width:"100vw",background:"rgba(0,0,0,0.1)",zIndex:-1}}>
-            <Box sx={{position:"relative", margin:"40vh auto",zIndex:1}}>
-                <Alert
-                    sx={{ width: "80%",marginTop:"50px",height:"100px" }}
 
-                    icon={<CheckIcon fontSize="inherit" />}
-                    action={
-                        <CloseIcon
-                            onClick={()=>setAlert(false)}
-                            sx={{ cursor: "pointer" }}
-                        />
-                    }
-                >
-                    {title&&title}
-                    <Typography variant="h6" component="div"> {text && text}</Typography>
-                </Alert>
-            </Box>
-        </Box>
+            <Alert
+                severity="info"
+                sx={{ width: "100%" }}
+                action={
+                    <>
+                        <Button color="inherit" size="small" onClick={() => alert("Button clicked!")}>
+                            ACTION
+                        </Button>
+                        <IconButton
+                            aria-label="close"
+                            color="inherit"
+                            size="small"
+                            onClick={() => setOpen(false)}
+                        >
+                            <CloseIcon fontSize="inherit" />
+                        </IconButton>
+                    </>
+                }
+            >
+                <AlertTitle>Notice</AlertTitle>
+                This is a full‑width alert with a button and a close icon.
+            </Alert>
 
         </>
     );
 }
 
-export default Popup;

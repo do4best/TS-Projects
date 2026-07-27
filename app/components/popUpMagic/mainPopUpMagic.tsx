@@ -4,7 +4,7 @@ import Popup from "@/app/components/popUpMagic/Popup";
 function MainPopUpMagic() {
     return (
         <>
-        <Popup/>
+        <Popup text={"Welcome to PopUp"}/>
         </>
     );
 }
