@@ -19,8 +19,8 @@ function MainPopUpMagic() {
         <>
             <Box  sx={{display:"flex", flexDirection:"column",justifyContent:"center",alignItems:"center"}}>
             <MainTitle title={"Welcome to PopUp"}/>
-            <Button variant={"contained"} color={"primary"} sx={{position:"relative", left:"200px"}} onClose={triggeredPo}> Cliked it</Button>
-                {(trigger || timeTrigger)&&(<Popup text={"Welcome to PopUp"} title={"This is triggered by button"} />)}
+            <Button variant={"contained"} color={"primary"} sx={{position:"relative", left:"200px"}} onClick={triggeredPo}> Cliked it</Button>
+                {(trigger || timeTrigger)&&(<Popup text={"Welcome to PopUp"} title={"This is triggered by button"}  />)}
             </Box>
         </>
     );

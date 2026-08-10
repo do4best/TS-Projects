@@ -5,9 +5,9 @@ import CloseIcon from "@mui/icons-material/Close";
 type textType ={
     text: string,
     title: string,
-    onClick:React.MouseEventHandler<HTMLAnchorElement>,
+    onClickAction:React.MouseEventHandler<HTMLButtonElement>,
 }
-export default function Popup({text,title,onClick}:textType) {
+export default function Popup({text,title,onClickAction}:textType) {
     const [open, setOpen] = useState(true);
 
     if (!open) return null;
@@ -19,7 +19,7 @@ export default function Popup({text,title,onClick}:textType) {
                 sx={{ width: "100%",marginLeft: "auto", marginRight: "auto",marginTop: "1rem", marginBottom: "1rem" }}
                 action={
                     <>
-                        <Button color="inherit" size="small" onClick={onclick}>
+                        <Button color="inherit" size="small" onClick={onClickAction}>
                             ACTION
                         </Button>
                         <IconButton

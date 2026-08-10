@@ -1,9 +1,15 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import { Geist, Geist_Mono,Manrope } from "next/font/google";
 import "./globals.css";
 import {AppRouterCacheProvider} from "@mui/material-nextjs/v13-appRouter";
-import Themes from "@/app/themes";
+import Themes from "@/app/theme";
+import Header from "@/app/components/theProject/header";
+import Footer from "@/app/components/theProject/footer";
 
+const manrope = Manrope({
+  variable: "--font-manrope",
+  subsets: ["latin"]
+})
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -33,13 +39,17 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
+      className={`${geistSans.variable} ${geistMono.variable} ${manrope.variable} h-full antialiased`}
     >
+    <body>
     <AppRouterCacheProvider>
       <Themes>
-      <body>{children}</body>
+        <Header/>
+        {children}
+        <Footer/>
       </Themes>
     </AppRouterCacheProvider>
+    </body>
     </html>
   );
 }

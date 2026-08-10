@@ -12,6 +12,7 @@ import MainAnotherDark from "@/app/components/anotherDarkMode/mainAnotherDark";
 import MainDigitalClock from "@/app/components/digitalClock/mainDigitalClock";
 import MainMotion from "@/app/components/underStandingMotion/mainMotion";
 import MainPopUpMagic from "@/app/components/popUpMagic/mainPopUpMagic";
+import TheprojectMain from "@/app/components/theProject/theprojectMain";
 
 export default function Home() {
   return (
@@ -27,7 +28,8 @@ export default function Home() {
     {/*   <MainAnotherDark/>*/}
     {/*   <MainDigitalClock/>*/}
     {/*   <MainMotion/>*/}
-       <MainPopUpMagic/>
+    {/*   <MainPopUpMagic/>*/}
+       <TheprojectMain/>
 
 
    </>
