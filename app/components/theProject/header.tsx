@@ -18,6 +18,7 @@ import Brightness4Icon from '@mui/icons-material/Brightness4';
 import Brightness7Icon from '@mui/icons-material/Brightness7';
 import { useState } from "react";
 import { useThemeToggle } from "@/app/theme";
+import HeroSection from "@/app/components/theProject/heroSection";
 
 export default function Header() {
     const [drawerOpen, setDrawerOpen] = useState(false);
@@ -38,13 +39,14 @@ export default function Header() {
                         My Complex Website
                     </Typography>
                     {/* Desktop buttons */}
-                    <Box sx={{ display: { xs: "none", md: "block" } }}>
+                    <Box sx={{ display: { xs: "none", md: "block",ml:20 },mr:50 }}>
                         {navItems.map((item) => (
-                            <Button key={item} color="inherit">
+                            <Button key={item} color="inherit" sx={{marginRight:"30px"}}>
                                 {item}
                             </Button>
                         ))}
                     </Box>
+                    <Button color="warning" variant={"contained"}>Login</Button>
                     <IconButton sx={{ ml: 1 }} onClick={toggleTheme} color="inherit">
                         {theme.palette.mode === 'dark' ? <Brightness7Icon /> : <Brightness4Icon />}
                     </IconButton>
@@ -69,6 +71,7 @@ export default function Header() {
                     ))}
                 </List>
             </Drawer>
+            <HeroSection/>
         </>
     );
 }
